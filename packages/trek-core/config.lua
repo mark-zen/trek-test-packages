@@ -1,5 +1,5 @@
 --//Gateway token
-token = ""
+token = "trek_..."
 
 config = {
     --Basic config
