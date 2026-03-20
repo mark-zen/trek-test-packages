@@ -3,5 +3,5 @@ token = ""
 
 config = {
     --Basic config
-    config = ""
+    test = ""
 }
